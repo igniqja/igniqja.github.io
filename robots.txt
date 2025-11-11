@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://igniqja.github.io/igniqja/sitemap.txt
